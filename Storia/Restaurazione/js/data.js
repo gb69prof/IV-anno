@@ -267,6 +267,11 @@ window.REST_DATA = {
         },
         {
           title: "Le contraddizioni geopolitiche",
+          map: {
+            src: "assets/img/maps/stati-cuscinetto.webp",
+            title: "Stati cuscinetto e «gendarme d’Europa»",
+            alt: "Carta dell’Europa dopo il Congresso di Vienna. Per contenere la Francia, a nord il Regno dei Paesi Bassi unisce le province settentrionali a quelle del futuro Belgio. A sud-est il Regno di Sardegna incorpora Genova e la Liguria, rafforzando le ambizioni dei Savoia in Italia. A nord-est la Prussia si ingrandisce sul Reno e aumenta il suo peso nel mondo germanico."
+          },
           paragraphs: [
             "La Prussia rafforzata sul Reno diventa una barriera contro la Francia, ma anche una potenza capace di contendere all'Austria la guida dell'area tedesca. Il Regno di Sardegna ingrandito serve a contenere la Francia, ma potrà un giorno contrastare l'Austria in Italia.",
             "Russia e Austria condividono la difesa dell'ordine, ma hanno interessi concorrenti nei Balcani e verso l'Impero ottomano. La Gran Bretagna vuole l'equilibrio continentale, ma rifiuta che le alleanze autorizzino sempre l'intervento negli affari interni degli Stati.",

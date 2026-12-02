@@ -90,6 +90,7 @@
             ${lesson.sections.map((section, sectionIndex) => `<section class="lesson-section" id="sezione-${sectionIndex + 1}">
               <span class="section-number">${lesson.number}.${sectionIndex + 1}</span><h2>${section.title}</h2>
               ${section.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join('')}
+              ${section.map ? lessonMap(section.map, sectionIndex) : ''}
               <div class="in-summary"><strong>In sintesi.</strong> ${section.summary}</div>
               ${sectionIndex < lesson.sections.length - 1 ? `<p class="bridge">Il passaggio successivo nasce da qui: ${lesson.sections[sectionIndex + 1].title.toLocaleLowerCase('it')}.</p>` : ''}
             </section>`).join('')}
@@ -111,6 +112,78 @@
       </div>
     </div>`;
     bindLessonActions(lesson, done);
+    app.querySelectorAll('.lesson-map').forEach(bindLessonMap);
+  }
+
+  function lessonMap(map, sectionIndex) {
+    const title = escapeHtml(map.title);
+    const src = escapeHtml(map.src);
+    const alt = escapeHtml(map.alt);
+    const caption = `lesson-map-caption-${sectionIndex}`;
+    const heading = `lesson-map-title-${sectionIndex}`;
+    return `<figure class="lesson-map">
+      <figcaption>
+        <span id="${caption}">${title}</span>
+        <button type="button" class="icon-button lesson-map-expand" aria-label="Ingrandisci lo schema a tutto schermo" aria-describedby="${caption}" aria-haspopup="dialog" title="Ingrandisci a tutto schermo">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/></svg>
+        </button>
+      </figcaption>
+      <img class="lesson-map-preview" src="${src}" alt="${alt}" width="2560" height="1440" loading="lazy">
+      <dialog class="lesson-map-dialog" aria-labelledby="${heading}">
+        <div class="lesson-map-display">
+          <div class="lesson-map-bar">
+            <strong id="${heading}">${title}</strong>
+            <button type="button" class="icon-button lesson-map-reduce" aria-label="Riduci lo schema e torna alla lezione" title="Riduci e torna alla lezione" autofocus>
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9h6V3m12 6h-6V3M3 15h6v6m12-6h-6v6"/></svg>
+            </button>
+          </div>
+          <img alt="${alt}" width="2560" height="1440">
+        </div>
+      </dialog>
+    </figure>`;
+  }
+
+  function bindLessonMap(figure) {
+    const preview = figure.querySelector('.lesson-map-preview');
+    const expand = figure.querySelector('.lesson-map-expand');
+    const dialog = figure.querySelector('.lesson-map-dialog');
+    const display = dialog.querySelector('.lesson-map-display');
+    const fullImage = display.querySelector('img');
+    const restoreFocus = () => {
+      if (expand.isConnected && !dialog.open) expand.focus({ preventScroll: true });
+    };
+
+    expand.addEventListener('click', () => {
+      fullImage.src = preview.src;
+      dialog.showModal();
+      if (document.fullscreenEnabled && display.requestFullscreen) {
+        display.requestFullscreen().catch(() => {});
+      }
+    });
+    dialog.querySelector('.lesson-map-reduce').addEventListener('click', () => {
+      if (document.fullscreenElement === display) {
+        document.exitFullscreen().catch(() => dialog.close());
+      } else {
+        dialog.close();
+      }
+    });
+    dialog.addEventListener('keydown', event => {
+      if (event.key === 'Escape') event.stopPropagation();
+    });
+    dialog.addEventListener('close', () => {
+      if (document.fullscreenElement === display) {
+        document.exitFullscreen().then(restoreFocus, restoreFocus);
+      } else {
+        restoreFocus();
+      }
+    });
+    display.addEventListener('fullscreenchange', () => {
+      if (document.fullscreenElement === display) {
+        if (!dialog.open) document.exitFullscreen().catch(() => {});
+      } else if (dialog.open) {
+        dialog.close();
+      }
+    });
   }
 
   function bindLessonActions(lesson, done) {
