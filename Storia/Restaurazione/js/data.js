@@ -267,11 +267,18 @@ window.REST_DATA = {
         },
         {
           title: "Le contraddizioni geopolitiche",
-          map: {
-            src: "assets/img/maps/stati-cuscinetto.webp",
-            title: "Stati cuscinetto e «gendarme d’Europa»",
-            alt: "Carta dell’Europa dopo il Congresso di Vienna. Per contenere la Francia, a nord il Regno dei Paesi Bassi unisce le province settentrionali a quelle del futuro Belgio. A sud-est il Regno di Sardegna incorpora Genova e la Liguria, rafforzando le ambizioni dei Savoia in Italia. A nord-est la Prussia si ingrandisce sul Reno e aumenta il suo peso nel mondo germanico."
-          },
+          maps: [
+            {
+              src: "assets/img/maps/stati-cuscinetto.webp",
+              title: "Stati cuscinetto e «gendarme d’Europa»",
+              alt: "Carta dell’Europa dopo il Congresso di Vienna. Per contenere la Francia, a nord il Regno dei Paesi Bassi unisce le province settentrionali a quelle del futuro Belgio. A sud-est il Regno di Sardegna incorpora Genova e la Liguria, rafforzando le ambizioni dei Savoia in Italia. A nord-est la Prussia si ingrandisce sul Reno e aumenta il suo peso nel mondo germanico."
+            },
+            {
+              src: "assets/img/maps/grandi-potenze.webp",
+              title: "Le grandi potenze e le loro rivalità",
+              alt: "Carta dell’Europa dopo Vienna. L’Austria domina sul Lombardo-Veneto e contende alla Russia l’influenza nei Balcani, alla Prussia la guida dell’area tedesca e al Regno di Sardegna il predominio nell’Italia settentrionale. Lo zar ottiene gran parte del Ducato di Varsavia e cerca accesso al Mediterraneo attraverso gli stretti ottomani, dove si scontra con gli interessi britannici. La Gran Bretagna presidia le rotte da Gibilterra, Malta e le Isole Ionie. La Francia rientra nel concerto europeo nel 1818, appoggia la separazione belga nel 1830 e nel 1859 si allea con il Regno di Sardegna contro l’Austria dopo gli accordi di Plombières."
+            }
+          ],
           paragraphs: [
             "La Prussia rafforzata sul Reno diventa una barriera contro la Francia, ma anche una potenza capace di contendere all'Austria la guida dell'area tedesca. Il Regno di Sardegna ingrandito serve a contenere la Francia, ma potrà un giorno contrastare l'Austria in Italia.",
             "Russia e Austria condividono la difesa dell'ordine, ma hanno interessi concorrenti nei Balcani e verso l'Impero ottomano. La Gran Bretagna vuole l'equilibrio continentale, ma rifiuta che le alleanze autorizzino sempre l'intervento negli affari interni degli Stati.",

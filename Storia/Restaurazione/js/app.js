@@ -90,7 +90,7 @@
             ${lesson.sections.map((section, sectionIndex) => `<section class="lesson-section" id="sezione-${sectionIndex + 1}">
               <span class="section-number">${lesson.number}.${sectionIndex + 1}</span><h2>${section.title}</h2>
               ${section.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join('')}
-              ${section.map ? lessonMap(section.map, sectionIndex) : ''}
+              ${(section.maps || []).map((map, mapIndex) => lessonMap(map, `${sectionIndex}-${mapIndex}`)).join('')}
               <div class="in-summary"><strong>In sintesi.</strong> ${section.summary}</div>
               ${sectionIndex < lesson.sections.length - 1 ? `<p class="bridge">Il passaggio successivo nasce da qui: ${lesson.sections[sectionIndex + 1].title.toLocaleLowerCase('it')}.</p>` : ''}
             </section>`).join('')}
@@ -115,12 +115,12 @@
     app.querySelectorAll('.lesson-map').forEach(bindLessonMap);
   }
 
-  function lessonMap(map, sectionIndex) {
+  function lessonMap(map, mapId) {
     const title = escapeHtml(map.title);
     const src = escapeHtml(map.src);
     const alt = escapeHtml(map.alt);
-    const caption = `lesson-map-caption-${sectionIndex}`;
-    const heading = `lesson-map-title-${sectionIndex}`;
+    const caption = `lesson-map-caption-${mapId}`;
+    const heading = `lesson-map-title-${mapId}`;
     return `<figure class="lesson-map">
       <figcaption>
         <span id="${caption}">${title}</span>
