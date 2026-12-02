@@ -91,6 +91,7 @@
               <span class="section-number">${lesson.number}.${sectionIndex + 1}</span><h2>${section.title}</h2>
               ${section.paragraphs.map(paragraph => `<p>${paragraph}</p>`).join('')}
               ${(section.maps || []).map((map, mapIndex) => lessonMap(map, `${sectionIndex}-${mapIndex}`)).join('')}
+              ${section.territories ? territoryTable(section.territories) : ''}
               <div class="in-summary"><strong>In sintesi.</strong> ${section.summary}</div>
               ${sectionIndex < lesson.sections.length - 1 ? `<p class="bridge">Il passaggio successivo nasce da qui: ${lesson.sections[sectionIndex + 1].title.toLocaleLowerCase('it')}.</p>` : ''}
             </section>`).join('')}
@@ -113,6 +114,28 @@
     </div>`;
     bindLessonActions(lesson, done);
     app.querySelectorAll('.lesson-map').forEach(bindLessonMap);
+  }
+
+  function territoryTable(territories) {
+    return `<div class="territory-guide">
+      <table class="territory-table" role="table">
+        <caption>${escapeHtml(territories.caption)}</caption>
+        <thead role="rowgroup">
+          <tr role="row"><th scope="col">Stato</th><th scope="col">Regioni e territori attuali</th><th scope="col">Dinastia o governo</th></tr>
+        </thead>
+        <tbody role="rowgroup">
+          ${territories.rows.map(([state, regions, government]) => `<tr role="row">
+            <th scope="row" role="rowheader">${escapeHtml(state)}</th>
+            <td role="cell"><span class="territory-label" aria-hidden="true">Regioni e territori attuali</span>${escapeHtml(regions)}</td>
+            <td role="cell"><span class="territory-label" aria-hidden="true">Dinastia o governo</span>${escapeHtml(government)}</td>
+          </tr>`).join('')}
+        </tbody>
+      </table>
+      <p class="territory-note">${escapeHtml(territories.note)}</p>
+      <ul class="territory-sources" aria-label="Fonti dell’approfondimento">
+        ${territories.sources.map(source => `<li><a href="${escapeHtml(source.url)}">${escapeHtml(source.label)}</a></li>`).join('')}
+      </ul>
+    </div>`;
   }
 
   function lessonMap(map, mapId) {

@@ -207,6 +207,42 @@ window.REST_DATA = {
             "L'Italia resta frammentata. Il Regno di Sardegna incorpora Genova; l'Austria governa direttamente il Lombardo-Veneto e influenza i ducati dell'Italia centrale; tornano lo Stato pontificio e i Borbone. Nel 1816 nasce il Regno delle Due Sicilie. Genova e Venezia, però, non riacquistano la loro indipendenza: anche questo dimostra che Vienna non ripristina davvero il passato."
           ],
           summary: "La carta del 1815 protegge l'equilibrio delle potenze più dei desideri delle popolazioni."
+        },
+        {
+          title: "L’Italia restaurata",
+          paragraphs: [
+            "Come si vede sulla carta la differenza tra un territorio governato da Vienna e uno in cui l’Austria esercitava la sua influenza? Nel Lombardo-Veneto l’imperatore governava direttamente. A Parma, Modena e Firenze contavano anche i legami dinastici con gli Asburgo.",
+            "La carta rappresenta l’assetto del 1815–1817. Nel 1816 Napoli e Sicilia furono riunite nel Regno delle Due Sicilie. Le regioni odierne aiutano a localizzare gli Stati di allora, che avevano confini differenti."
+          ],
+          maps: [
+            {
+              src: "assets/img/maps/italia-restaurata.webp",
+              title: "Carta dell’Italia restaurata (1815–1817)",
+              alt: "Carta politica con nove Stati numerati da nord a sud: Regno di Sardegna, Lombardo-Veneto, Parma, Modena, Massa e Carrara, Lucca, Toscana, Stato pontificio e Regno delle Due Sicilie. La Sardegna fa parte del regno dei Savoia. Trento, Bolzano e Trieste figurano nei domini asburgici esterni al Lombardo-Veneto. San Marino e le enclave pontificie sono indicati con un punto. La tabella seguente riporta i territori attuali e i governi."
+            }
+          ],
+          territories: {
+            caption: "Stati, regioni attuali e governi",
+            rows: [
+              ["1. Regno di Sardegna", "Piemonte, Valle d’Aosta, Liguria e Sardegna. Comprendeva anche la Lomellina e l’Oltrepò pavese (oggi Lombardia), Bobbio (oggi Emilia-Romagna), la Savoia e Nizza (oggi Francia).", "Savoia · Vittorio Emanuele I"],
+              ["2. Regno Lombardo-Veneto", "Gran parte della Lombardia, il Veneto e la parte centrale e occidentale del Friuli (all’incirca le attuali aree di Udine e Pordenone).", "Asburgo-Lorena · Francesco I d’Austria"],
+              ["3. Ducato di Parma, Piacenza e Guastalla", "Parte dell’Emilia-Romagna, con Parma, Piacenza e Guastalla, oggi in provincia di Reggio Emilia.", "Maria Luigia d’Asburgo-Lorena. Nel 1847 Parma e Piacenza passano ai Borbone-Parma e Guastalla a Modena."],
+              ["4. Ducato di Modena e Reggio", "Parte dell’Emilia-Romagna, con Modena, Reggio e Mirandola, e della Toscana, con aree della Garfagnana e della Lunigiana.", "Asburgo-Este (Austria-Este) · Francesco IV"],
+              ["5. Ducato di Massa e Principato di Carrara", "Toscana nord-occidentale, intorno a Massa e Carrara.", "Maria Beatrice Cybo d’Este. Nel 1829 i territori passano a Modena."],
+              ["6. Ducato di Lucca", "Toscana nord-occidentale, intorno a Lucca e a Viareggio.", "Borbone-Parma · Maria Luisa di Borbone. Nel 1847 il ducato passa alla Toscana."],
+              ["7. Granducato di Toscana", "Gran parte della Toscana attuale, compresa l’isola d’Elba.", "Asburgo-Lorena di Toscana · Ferdinando III"],
+              ["8. Stato pontificio", "Gran parte di Lazio, Umbria e Marche, con Bologna, Ferrara e la Romagna nell’attuale Emilia-Romagna. Comprendeva anche le enclave di Benevento (Campania) e Pontecorvo (Lazio).", "Pio VII · monarchia elettiva governata dal papa"],
+              ["9. Regno delle Due Sicilie", "Abruzzo, Molise, Campania, Puglia, Basilicata, Calabria e Sicilia. Comprendeva anche aree oggi nel Lazio, come Gaeta, Sora e Cittaducale.", "Borbone delle Due Sicilie · Ferdinando I"],
+              ["Repubblica di San Marino", "Oggi Stato indipendente tra Emilia-Romagna e Marche.", "Repubblica con due capitani reggenti"]
+            ],
+            note: "Trento e Bolzano appartenevano al Tirolo asburgico. Trieste e Gorizia rientravano nei domini costieri austriaci. Erano territori dell’Impero d’Austria esterni al Regno Lombardo-Veneto.",
+            sources: [
+              { label: "Treccani, L’Italia della Restaurazione", url: "https://www.treccani.it/enciclopedia/italia_%28Dizionario-di-Storia%29/" },
+              { label: "Archivi di Stato, Ducato austro-estense", url: "https://sias-archivi.cultura.gov.it/cgi-bin/pagina.pl?Chiave=64&TipoPag=contesto" },
+              { label: "Lombardia Beni Culturali, Regno Lombardo-Veneto", url: "https://lombardiabeniculturali.it/istituzioni/schede/100006/" }
+            ]
+          },
+          summary: "L’Italia restaurata resta divisa. Vienna governa direttamente il Lombardo-Veneto e ha legami dinastici con diverse corti italiane."
         }
       ],
       coordinates: ["settembre 1814: apertura del Congresso", "9 giugno 1815: Atto finale", "26 settembre 1815: Santa Alleanza", "20 novembre 1815: Quadruplice Alleanza", "1816: Regno delle Due Sicilie", "1818: Francia ammessa nel concerto europeo"],

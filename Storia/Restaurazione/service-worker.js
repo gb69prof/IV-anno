@@ -1,5 +1,5 @@
 const CACHE_PREFIX = 'restaurazione-';
-const CACHE = `${CACHE_PREFIX}v5-grandi-potenze`;
+const CACHE = `${CACHE_PREFIX}v6-italia-restaurata`;
 const CORE = [
   '../../privacy.html',
   '../../accessibilita.html',
@@ -25,6 +25,7 @@ const CORE = [
   'assets/img/maps/italia-1815.svg',
   'assets/img/maps/stati-cuscinetto.webp',
   'assets/img/maps/grandi-potenze.webp',
+  'assets/img/maps/italia-restaurata.webp',
   'assets/img/protagonisti/metternich.jpg',
   'assets/img/protagonisti/alessandro-i.jpg',
   'assets/img/protagonisti/francesco-i.jpg',
