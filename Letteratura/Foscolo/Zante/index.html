@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#12252a"><meta name="description" content="Entra nell’isola di Foscolo: un viaggio tra il cosmo, le fratture e le opere. Esplora dal computer o dal browser del Quest.">
+<title>Zante · Abitare Foscolo | GBProf</title>
+<link rel="stylesheet" href="style.css?v=2">
+<script defer src="vendor/babylon.js"></script><script defer src="vendor/babylonjs.loaders.min.js"></script><script defer src="vendor/babylon.gui.min.js"></script>
+<script defer src="chapter-art.js?v=2"></script><script defer src="chapter-visit.js?v=2"></script><script defer src="quest-profile.js?v=2.0.0"></script><script defer src="xr-runtime.js?v=2.0.0"></script><script defer src="chapter-player.js?v=2.0.0"></script>
+</head>
+<body>
+<canvas id="world" aria-label="Ambiente tridimensionale di Zante" tabindex="0"></canvas>
+<main id="welcome">
+ <div class="veil"></div>
+ <header><a class="brand" href="../">GB<span>PROF</span> <i>/</i> LETTERATURA</a><span class="edition">UN’ISOLA DA ATTRAVERSARE</span></header>
+ <section class="intro">
+  <p class="eyebrow">UGO FOSCOLO · ESPERIENZA IMMERSIVA</p>
+  <h1>Zante<span>Abitare Foscolo.</span></h1>
+  <p class="lead">Tra il moto del cosmo e le tracce della vita.<br>Un’isola, quattro opere, il tuo cammino.</p>
+  <div class="entry-options">
+   <button class="entry primary" id="enter-pc"><span class="entry-icon" aria-hidden="true">↗</span><strong>Entra nell’isola</strong><small>Dal computer · tastiera e mouse</small></button>
+   <button class="entry" id="enter-vr"><span class="entry-icon" aria-hidden="true">◎</span><strong>Entra con il Quest</strong><small id="vr-note">Apri questa pagina nel browser del visore</small></button>
+  </div>
+  <p id="load-status" role="status" aria-live="polite">Nessuna installazione. Ogni luogo si carica quando lo raggiungi.</p><progress id="load-progress" max="100" value="0" hidden></progress>
+  <div class="intro-bottom"><button class="text-button" id="welcome-help">Come si visita</button><span>PC + QUEST 3 · 2.0.0</span><a href="credits.html">Fonti e crediti</a></div>
+ </section>
+ <div class="island-caption"><span>01 — IL COSMO</span><p>Il mondo continua a muoversi.</p></div>
+</main>
+<div id="hud" hidden>
+ <div class="topbar"><button id="menu-toggle" aria-label="Apri il menu del percorso">☰ <span>Percorso</span></button><span id="place">LA RIVA DI ZANTE</span><button id="text-toggle" aria-pressed="true">Testi: sì</button></div>
+ <div id="reticle" aria-hidden="true"></div>
+ <button id="interaction" hidden></button>
+ <div id="caption" role="status" hidden></div>
+ <div class="bottom-controls"><button id="listen" hidden>Ascolta Foscolo</button><button id="media-toggle" hidden>Pausa voce</button><button id="media-stop" hidden>Interrompi</button><button id="jump">Salto 4 m</button><button id="xr-button" hidden>Entra in VR</button></div>
+ <div id="toast" role="status" hidden></div>
+ <div id="touch-controls" hidden><button data-move="forward" aria-label="Avanti">↑</button><button data-move="left" aria-label="Sinistra">←</button><button data-move="back" aria-label="Indietro">↓</button><button data-move="right" aria-label="Destra">→</button></div>
+</div>
+<dialog id="menu">
+ <div class="dialog-head"><p class="eyebrow">IL TUO CAMMINO</p><button class="close" data-close aria-label="Chiudi il menu">×</button></div>
+ <h2>I luoghi di Zante</h2><p class="muted">Cammina tra i luoghi o scegli da dove proseguire.</p>
+ <nav id="destinations" aria-label="Luoghi dell’isola"></nav>
+ <div class="settings"><label>Voce di Foscolo <input id="voice-volume" type="range" min="0" max="1" value="0.9" step="0.05"></label><label><input id="subtitles" type="checkbox" checked> Mostra i testi facoltativi</label><label>Qualità <select id="quality"><option value="balanced">Equilibrata</option><option value="high">Alta</option></select></label></div>
+ <p class="help-line">W A S D / frecce: cammina · Mouse: guarda · E: interagisci · Spazio: salto di 4 m · Esc: menu</p>
+ <button class="resume primary" id="resume">Riprendi il cammino</button><button class="text-button" id="help-button">Comandi per PC e visore</button>
+ <footer><a href="../">Torna a Foscolo</a><a href="credits.html" target="_blank" rel="noopener">Fonti e crediti</a></footer>
+</dialog>
+<dialog id="help"><div class="dialog-head"><p class="eyebrow">PRENDI CONFIDENZA</p><button class="close" data-close aria-label="Chiudi istruzioni">×</button></div><h2>Esplora con il tuo ritmo.</h2><h3>Dal computer</h3><p>Premi <b>W A S D</b> o le frecce per camminare. Clicca sul paesaggio e muovi il mouse per guardarti intorno. Punta un oggetto e premi <b>E</b> o clicca per interagire. <b>Spazio</b> ti porta circa quattro metri avanti, se il passaggio è libero. <b>Esc</b> libera il mouse e apre il menu.</p><h3>Con Quest 3</h3><p>Apri questa pagina nel browser del visore e scegli <b>Entra con il Quest</b>. Puoi camminare nello spazio fisico consentito. Con i controller, usa la levetta sinistra per avanzare, la destra per girare a scatti. Punta il terreno e usa il comando di teletrasporto; oppure seleziona <b>Salto 4 m</b> sul pannello alla tua sinistra. Punta e premi il grilletto per scegliere.</p><p>Con il tracciamento delle mani attivo, le mani compaiono nello spazio: punta e unisci pollice e indice per selezionare. Il pannello laterale offre spostamento, ritorno al bivio e interruttore dei testi.</p><h3>Voce, testi e ritorno</h3><p>Avvicinati a Foscolo per ascoltarlo. I testi si possono togliere e rimettere in ogni momento. Ripercorri il sentiero d’ingresso per tornare alla piazza. I progressi si salvano soltanto in questo browser.</p><button class="resume primary" data-close>Ho capito</button></dialog>
+<dialog id="choice"><div class="dialog-head"><p class="eyebrow">LE ILLUSIONI</p><button class="close" data-close aria-label="Chiudi">×</button></div><h2 id="choice-title"></h2><p id="choice-description"></p><div id="choice-options"></div></dialog>
+<div id="fade" aria-hidden="true"></div>
+</body></html>
