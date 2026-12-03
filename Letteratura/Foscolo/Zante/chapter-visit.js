@@ -76,7 +76,7 @@ function updateChapterObjects(p,dt) {
     boat.position.set(Math.sin(Math.PI*t)*1.4,.16+Math.sin(crossing.elapsed*1.2)*.045,-65+47.35*t);
     const cam=activeCamera(),delta=boat.position.subtract(crossing.last);
     cam.position.addInPlace(delta);crossing.last.copyFrom(boat.position);
-    if(f===1){crossing=null;save.landed=true;persist();placeInChapter(chapters[0],null);}
+    if(f===1){crossing=null;save.landed=true;persist();placeInChapter(chapters[0],null);if(APP.touch)toast('Tocca il pontile per camminare. Trascina per guardarti intorno.',6);}
   }
   for(const gate of gateLeaves){const target=flatDistance(p,gate.point)<3.8?-1.74:0;gate.hinge.rotation.y+=Math.sign(target-gate.hinge.rotation.y)*Math.min(Math.abs(target-gate.hinge.rotation.y),dt*3);}
   if(seatedReader&&seatedReader.mesh.isEnabled()){
@@ -102,13 +102,20 @@ async function fetchChapter(id){
   const data=await json('chapters/'+id+'/scene.json');
   const res=await fetch(data.geometryUrl);
   if(!res.ok)throw Error('Geometrie '+id+': '+res.status);
-  const compressed=await res.blob();
-  const buffer=await new Response(compressed.stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  let buffer;
+  if(typeof DecompressionStream==='function' && res.body?.pipeThrough){
+    buffer=await new Response(res.body.pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();
+  }else{
+    const {gunzipSync}=await import('./vendor/fflate-0.8.2.js');
+    const bytes=gunzipSync(new Uint8Array(await res.arrayBuffer()));
+    buffer=bytes.buffer.slice(bytes.byteOffset,bytes.byteOffset+bytes.byteLength);
+  }
   if(buffer.byteLength!==data.geometryBytes)throw Error('Geometrie incomplete: '+id);
   return {data,buffer};
 }
 async function changeChapter(id,initial=false){
   const dest=chapters.find(d=>d.id===id);if(!dest||changingChapter)return;
+  resetTouchNavigation();
   const previous=currentChapter;
   if(previous===id){
     $('menu').close();
@@ -116,6 +123,7 @@ async function changeChapter(id,initial=false){
     placeInChapter(dest,null);return;
   }
   changingChapter=true;
+  if(APP.touch){clearTimeout(toast.timer);$('toast').hidden=true;}
   $('menu').close();$('fade').textContent='Verso '+titles[id]+'…';$('fade').style.opacity='1';
   if(APP.xr)toast('Caricamento: '+titles[id]);
   try{
