@@ -1,40 +1,36 @@
 <!doctype html>
 <html lang="it">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#15201d"><meta name="description" content="Porta di accesso ai percorsi di Letteratura, Storia e Approfondimenti del quarto anno.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#142c27">
+<meta name="description" content="Dall’Illuminismo al Romanticismo, dalle rivoluzioni del Settecento all’Italia unita.">
 <title>Quarto anno — gbprof e Libera</title>
-<style>
-:root{--ink:#faf5e8;--muted:#cbd3cd;--line:rgba(255,255,255,.15);--gold:#dfb65f}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;background:#15201d}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 16% 18%,rgba(74,133,111,.28),transparent 32rem),radial-gradient(circle at 86% 78%,rgba(170,91,54,.22),transparent 32rem),linear-gradient(120deg,transparent 0 48%,rgba(255,255,255,.025) 48% 52%,transparent 52%)}
-.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;z-index:10;background:#fff;color:#111;padding:.8rem 1rem;border-radius:.6rem}
-main{position:relative;width:min(1120px,calc(100% - 2rem));margin:auto;padding:clamp(2.5rem,7vw,6rem) 0}
-.eyebrow{margin:0 0 .8rem;color:var(--gold);font-size:.8rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
-h1{max-width:850px;margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(3rem,9vw,7rem);font-weight:500;line-height:.88;letter-spacing:-.05em}
-.intro{max-width:720px;margin:1.6rem 0 3rem;color:var(--muted);font-size:clamp(1rem,2vw,1.2rem);line-height:1.7}
-.choices{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem}
-.card{position:relative;isolation:isolate;min-height:350px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;border:1px solid var(--line);border-radius:1.5rem;padding:clamp(1.5rem,4vw,2.5rem);color:inherit;text-decoration:none;box-shadow:0 24px 70px rgba(0,0,0,.22);transition:transform .25s,border-color .25s,box-shadow .25s}
-.card::before{content:"";position:absolute;z-index:-2;inset:0;background:var(--wash)}.card::after{content:attr(data-mark);position:absolute;z-index:-1;right:-.03em;top:-.18em;color:rgba(255,255,255,.07);font-family:Georgia,serif;font-size:17rem;line-height:1}
-.card:hover,.card:focus-visible{transform:translateY(-6px);border-color:rgba(255,255,255,.4);box-shadow:0 30px 80px rgba(0,0,0,.34)}
-.literature{--wash:linear-gradient(155deg,#345c4d,#203d34 55%,#15201d)}.history{--wash:linear-gradient(155deg,#71422c,#422c25 55%,#15201d)}
-.checks{--wash:linear-gradient(155deg,#50634a,#2e4535 55%,#15201d);grid-column:1/-1;min-height:260px}.exam{--wash:linear-gradient(155deg,#5d4b77,#352c4d 55%,#15201d);grid-column:1/-1;min-height:260px}.deepening{--wash:linear-gradient(155deg,#294b65,#203443 55%,#15201d);grid-column:1/-1;min-height:260px}
-.number{font-size:.76rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.7)}
-h2{margin:.5rem 0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.2rem,5vw,4rem);font-weight:500}.card p{max-width:34rem;margin:0;color:rgba(255,255,255,.76);line-height:1.55}
-.open{display:inline-flex;align-items:center;gap:.55rem;margin-top:1.5rem;font-weight:800}.open::after{content:"→";font-size:1.3em;transition:transform .2s}.card:hover .open::after{transform:translateX(.3rem)}
-footer{display:flex;justify-content:space-between;gap:1rem;margin-top:2rem;color:#9faea7;font-size:.82rem}
-@media(max-width:720px){.choices{grid-template-columns:1fr}.card{min-height:290px}footer{flex-direction:column}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
-  <link rel="stylesheet" href="./pwa-common/gbprof-accessibility.css?v=1">
+<link rel="stylesheet" href="./pwa-common/gbprof-accessibility.css?v=1"><link rel="stylesheet" href="/Spazi/libro-aperto/edizione.css?v=1">
 </head>
-<body><a class="skip" href="#percorsi">Vai ai percorsi</a><main>
-<header><p class="eyebrow">gbprof · Percorsi didattici</p><h1>Quarto anno</h1><p class="intro">Il laboratorio della modernità: la letteratura dà voce all’individuo, la storia abbatte l’Antico regime e costruisce nazioni, industrie e società nuove.</p></header>
-<section id="percorsi" class="choices" aria-label="Scegli un percorso">
-<a class="card literature" href="./Letteratura/" data-mark="L"><span class="number">Percorso 01</span><h2>Letteratura</h2><p>Dall’Illuminismo al Romanticismo: Parini, Foscolo, Manzoni e Leopardi dentro la nascita della sensibilità moderna.</p><span class="open">Entra nel percorso</span></a>
-<a class="card history" href="./Storia/" data-mark="S"><span class="number">Percorso 02</span><h2>Storia</h2><p>Dalle rivoluzioni del Settecento all’Italia unita e alla società di massa: il lungo Ottocento che inventa il presente.</p><span class="open">Entra nel percorso</span></a>
-<a class="card deepening" href="./Approfondimenti/" data-mark="A"><span class="number">Percorso 03</span><h2>Approfondimenti</h2><p>Persone, documenti e problemi da esplorare oltre la lezione. Il primo percorso: la Rivoluzione francese, dal 1789 al colpo di Stato di Napoleone.</p><span class="open">Esplora gli approfondimenti</span></a>
-<a class="card exam" href="./Prima-prova/" data-mark="P"><span class="number">Percorso 04</span><h2>Preparazione alla prima prova</h2><p>Esame di Stato · Italiano. Lezioni, metodi e mappe concettuali per affrontare la prova scritta. Si comincia dalla Tipologia B.</p><span class="open">Preparati alla prova</span></a>
-<a class="card checks" href="./Verifiche-scritte/" data-mark="V"><span class="number">Percorso 05</span><h2>Verifiche scritte</h2><p>Prove di Italiano da leggere online e scaricare in PDF. Prima verifica: Kant, Sapere aude, Tipologia B.</p><span class="open">Apri le verifiche</span></a>
-</section><footer><span>Quarto anno · Italiano e Storia</span><span>gbprof e Libera</span></footer>
-</main>  <script src="./pwa-common/gbprof-accessibility.js?v=1"></script>
-</body></html>
+<body>
+<div class="folio">
+<a class="skip" href="#percorsi">Vai ai percorsi</a>
+<nav class="bar" aria-label="Navigazione del libro"><a href="/#lezioni">← Lezioni</a><a class="brandline" aria-label="gbprof, pagina iniziale" href="/">gbprof</a><div class="edgenav"><a class="prev" href="/III-anno/">← 3° anno</a><a href="/V-anno/">5° anno →</a></div></nav>
+<main class="cover" id="percorsi" tabindex="-1">
+<div class="volume">
+<div class="leaf left"></div><div class="leaf right"></div><div class="frame" aria-hidden="true"><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg></div><div class="ribbon" aria-hidden="true"><svg viewBox="0 0 30 42" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M15 39Q23 29 15 21L15 4M15 28Q3 29 4 19Q12 20 15 28M16 21Q16 12 25 10Q25 19 16 21M15 16Q14 9 7 8Q6 14 15 16"/><path fill="currentColor" d="M15 1l2.4 4-2.4 4-2.4-4z"/></svg></div>
+<div class="front year-front"><p class="running">Lezioni · Volume IV</p>
+<div><h1>Quarto anno</h1><p class="ital">Il laboratorio della modernità</p></div>
+<img class="engraving" src="/Spazi/libro-aperto/anno-4.webp" width="512" height="341" loading="lazy" decoding="async" alt="">
+<p class="lead">Dall’Illuminismo al Romanticismo, dalle rivoluzioni del Settecento all’Italia unita.</p><div class="division "><h2>Lezioni per anno</h2><nav class="tabs" aria-label="Lezioni per anno"><a href="/I-anno/" aria-label="1° anno">1° <span class="label">anno</span></a><a href="/II-anno/" aria-label="2° anno">2° <span class="label">anno</span></a><a href="/III-anno/" aria-label="3° anno">3° <span class="label">anno</span></a><span aria-current="page" aria-label="4° anno">4° <span class="label">anno</span></span><a href="/V-anno/" aria-label="5° anno">5° <span class="label">anno</span></a></nav></div></div><div class="verso school"><div class="chapterhead"><h2>Percorsi</h2><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div>
+<nav class="index-list" aria-label="Percorsi del quarto anno">
+<a class="entry" href="./Letteratura/"><span class="entry-line"><b>Letteratura</b><i></i><em aria-hidden="true">I</em></span><span class="desc">Dall’Illuminismo al Romanticismo: Parini, Foscolo, Manzoni e Leopardi dentro la nascita della sensibilità moderna.</span></a>
+<a class="entry" href="./Storia/"><span class="entry-line"><b>Storia</b><i></i><em aria-hidden="true">II</em></span><span class="desc">Dalle rivoluzioni del Settecento all’Italia unita e alla società di massa: il lungo Ottocento che inventa il presente.</span></a>
+<a class="entry" href="./Approfondimenti/"><span class="entry-line"><b>Approfondimenti</b><i></i><em aria-hidden="true">III</em></span><span class="desc">Persone, documenti e problemi da esplorare oltre la lezione. Il primo percorso: la Rivoluzione francese, dal 1789 al colpo di Stato di Napoleone.</span></a>
+<a class="entry" href="./Prima-prova/"><span class="entry-line"><b>Preparazione alla prima prova</b><i></i><em aria-hidden="true">IV</em></span><span class="desc">Esame di Stato · Italiano. Lezioni, metodi e mappe concettuali per affrontare la prova scritta. Si comincia dalla Tipologia B.</span></a>
+<a class="entry" href="./Verifiche-scritte/"><span class="entry-line"><b>Verifiche scritte</b><i></i><em aria-hidden="true">V</em></span><span class="desc">Prove di Italiano da leggere online e scaricare in PDF. Prima verifica: Kant, Sapere aude, Tipologia B.</span></a>
+</nav></div>
+</div>
+</main>
+
+<footer class="f-end" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="/privacy.html">Privacy dei materiali</a><a href="/accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
+</div>
+<script src="./pwa-common/gbprof-accessibility.js?v=1"></script>
+</body>
+</html>
