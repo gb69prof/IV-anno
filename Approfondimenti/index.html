@@ -1,4 +1,85 @@
 <!doctype html>
-<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#15201d"><meta name="description" content="Gli approfondimenti del quarto anno: percorsi tematici di storia e letteratura di gbprof."><title>Approfondimenti · Quarto anno · gbprof</title><link rel="stylesheet" href="../pwa-common/gbprof-accessibility.css?v=1"><style>
-*{box-sizing:border-box}body{margin:0;min-height:100vh;background:#15201d;color:#faf5e8;font-family:system-ui,-apple-system,sans-serif;line-height:1.65}main{width:min(1120px,calc(100% - 2.4rem));margin:auto;padding:2rem 0 4rem}a{color:inherit;text-underline-offset:.2em}:focus-visible{outline:3px solid #e1bc71;outline-offset:5px}.skip{position:absolute;top:-100px}.skip:focus{top:1rem;background:#fff;color:#111;padding:1rem}.back{font-size:.85rem}.kicker{color:#dfb65f;text-transform:uppercase;letter-spacing:.16em;font-size:.75rem;font-weight:800;margin-top:3rem}h1,h2{font-family:Georgia,serif;font-weight:500;line-height:1.05}h1{font-size:clamp(2.8rem,8vw,6.5rem);letter-spacing:-.04em;margin:.5rem 0 1.5rem}.intro{color:#cbd3cd;max-width:680px;font-size:1.15rem;margin-bottom:3rem}.feature{display:grid;grid-template-columns:1fr 1fr;border:1px solid #50625b;border-radius:1rem;overflow:hidden;text-decoration:none;background:#20342e}.feature img{width:100%;height:100%;min-height:330px;object-fit:cover}.content{padding:2rem;display:flex;flex-direction:column;justify-content:center}.content .kicker{margin:0}h2{font-size:clamp(2rem,4vw,3.5rem);margin:.8rem 0 1rem}.content p{color:#cbd3cd}.open{font-weight:800;color:#e5bd6b;margin-top:1rem}.feature:hover{border-color:#dfb65f;background:#294339}footer{border-top:1px solid #50625b;margin-top:3rem;padding-top:1.4rem;font-size:.8rem;color:#b2c1b9;display:flex;justify-content:space-between;gap:1rem}@media(max-width:700px){.feature{grid-template-columns:1fr}.feature img{height:250px;min-height:0}.content{padding:1.4rem}footer{flex-wrap:wrap}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
-</style></head><body><a class="skip" href="#percorsi">Vai agli approfondimenti</a><main><a class="back" href="../index.html">← Quarto anno</a><header><p class="kicker">gbprof · Percorsi tematici</p><h1>Approfondimenti</h1><p class="intro">Entrare nei problemi, incontrare le persone, interrogare le fonti. Percorsi per dare profondità a ciò che studiamo.</p></header><section id="percorsi" aria-label="Approfondimenti disponibili"><a class="feature" href="./Rivoluzione-francese/index.html"><img src="./Rivoluzione-francese/assets/bastiglia.webp" alt="La presa della Bastiglia nell’acquerello di Jean-Pierre Houël del 1789." width="1600" height="1216"><div class="content"><span class="kicker">Storia · 1789–1799</span><h2>La Rivoluzione francese</h2><p>Dall’Antico regime al colpo di Stato di Napoleone. Il diario degli eventi, le donne e gli uomini, i gruppi politici e i documenti di un decennio decisivo.</p><span class="open">Entra nel percorso →</span></div></a></section><footer><span>Quarto anno · Approfondimenti</span><span>gbprof e Libera</span></footer></main><script src="../pwa-common/gbprof-accessibility.js?v=1"></script></body></html>
+<html lang="it"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#17362e"><meta name="description" content="Gli approfondimenti del quarto anno: percorsi tematici di storia e letteratura di gbprof."><title>Approfondimenti · Quarto anno · gbprof</title><link rel="stylesheet" href="../pwa-common/gbprof-accessibility.css?v=1">
+<link rel="stylesheet" href="/Spazi/libro-aperto/edizione.css?v=1">
+<style>
+.folio .cover{margin:0;max-width:none;min-height:0;isolation:isolate}
+.folio .front,.folio .verso{min-width:0}
+.folio .front>div,.folio .front .running,.folio .chapterhead h2{max-width:100%}
+.folio .volume :is(h1,h2,b,a,p,span){text-transform:none}
+.folio .volume .running{text-transform:uppercase}
+.folio .volume .entry{color:var(--ink);background:none;border:none;border-radius:0;box-shadow:none;width:auto}
+.folio .volume .entry .desc:empty{display:none}
+.folio .volume .entry small{font:italic max(.91em,.915rem)/1.3 Georgia,serif;color:#7c3024}
+.folio .volume .entry small:empty{display:none}
+.folio .entry[aria-disabled=true]{pointer-events:none}
+.folio .entry[aria-disabled=true] b{color:#605549}
+.folio .volume .entry[aria-disabled=true] .desc{display:none}
+.folio .chapter{display:flex;flex-direction:column;flex:1;gap:.68em}
+.folio .chapter>.index-list{display:flex;flex-direction:column;justify-content:space-evenly}
+.folio .chapter.short>.index-list{justify-content:center;gap:1.6em;flex-grow:0;margin-block:.6em}
+.folio .chapter.short{justify-content:center}
+.folio .volume .entry:focus-visible{outline:3px solid #79291f}
+.folio .supplement a.illustration{display:block;text-decoration:none;color:#341b17}
+.folio .supplement a.illustration:hover h3{text-decoration:underline}
+.folio .supplement .illustration img{background:#f4ebcf;object-fit:contain}
+.folio .supplement .illustration p{color:#47392d;line-height:1.5}
+.folio .supplement .illustrated{gap:2em}
+.folio .chapterhead h2{padding:0;margin:0}
+.folio .front.long-word h1{font-size:2.72em}
+.folio .volume .compact .chapterhead{padding-inline:.85em}
+.folio .volume .chapter:focus-visible{outline:0}
+.folio .volume .chapter:focus-visible h2{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.14em}
+@media(min-width:801px) and (max-height:850px){
+ .folio .chapter .index-list{gap:.04em}
+ .folio .volume .lesson-front .ital{font-size:1.67em}
+}
+@media(min-width:801px) and (max-width:1020px){
+ .folio .front.long-word h1{font-size:2.36em}
+}
+@media(max-width:800px){
+ .folio .front.long-word h1{font-size:clamp(1.6rem,7.45vw,2.63rem)}
+ .folio .volume .compact .chapterhead{padding-inline:0}
+ .folio .chapter.short>.index-list{gap:1em}
+ .folio .volume .entry small{font-size:.94rem}
+ .folio .chapter .chapterhead h2{font-size:clamp(1.5rem,6.25vw,2.1rem)}
+}
+@media print{
+}
+.folio .entry-line em{align-self:flex-end;padding-bottom:.11em}
+.folio .volume .front h1{hyphens:manual}
+.folio .volume .chapterhead h2{text-wrap:balance}
+.folio .volume .selettore{display:none}
+@media(max-width:800px){
+ .folio .volume .selettore{display:grid;gap:.26em;width:100%;min-width:0;color:#71251f;font:1rem/1.4 Georgia,serif}
+ .folio .volume .selettore select{color:#fffbed;background:#79291f;border:0;border-radius:0;font:1rem/1.4 Georgia,serif;min-width:0;width:100%;max-width:100%;min-height:44px;padding:.5rem}
+ .folio .volume .selettore select:focus-visible{outline:3px solid #76251d;outline-offset:3px}
+ .folio .entry-line b{text-wrap:pretty}
+}
+
+</style>
+</head>
+<body>
+<div class="folio indice-materie">
+<a class="skip" href="#percorsi">Vai all’indice</a>
+<nav class="bar" aria-label="Navigazione del libro"><a href="/IV-anno/">← Quarto anno</a><a class="brandline" aria-label="gbprof, pagina iniziale" href="/">gbprof</a><div class="edgenav"><a href="/#lezioni">Tutte le classi →</a></div></nav>
+<main class="cover" id="percorsi" tabindex="-1">
+<div class="volume">
+<div class="leaf left"></div><div class="leaf right"></div><div class="frame" aria-hidden="true"><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg><svg viewBox="0 0 46 46" width="46" height="46" fill="none" stroke="currentColor" aria-hidden="true"><path d="M0 36V0H36M5 42V5H42M1 21Q19 20 21 1M5 27Q25 25 27 5" stroke-width=".82"/><path fill="currentColor" stroke="none" d="M7 8Q15 8 15 15Q8 15 7 8M27 8Q33 12 39 7Q32 7 27 8M8 27Q12 33 7 39Q7 32 8 27M19 19Q23 19 24 23Q20 24 19 19"/></svg></div><div class="ribbon" aria-hidden="true"><svg viewBox="0 0 30 42" fill="none" stroke="currentColor" stroke-linejoin="round"><path d="M15 39Q23 29 15 21L15 4M15 28Q3 29 4 19Q12 20 15 28M16 21Q16 12 25 10Q25 19 16 21M15 16Q14 9 7 8Q6 14 15 16"/><path fill="currentColor" d="M15 1l2.4 4-2.4 4-2.4-4z"/></svg></div>
+<div class="front long-word"><p class="running">gbprof &nbsp;·&nbsp; Quarto anno</p>
+<div><h1>Approfondimenti</h1><p class="ital">Le persone, gli eventi, le fonti</p></div>
+<img class="engraving" src="tavola-libro.webp" width="512" height="341" decoding="async" alt="">
+<div class="sectionmark"><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div></div><div class="verso brief"><div class="chapterhead"><h2>Storia · 1789–1799</h2><svg class="floret" aria-hidden="true" viewBox="-68 -15 136 30" fill="currentColor"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/><g transform="scale(-1 1)"><path d="M-2 5C-12-4-24 8-36 3C-46-2-46-9-40-10C-35-11-33-5-37-4C-40-3-41-5-40-6M-23 3C-32 2-37-2-37-2M-16 3Q-25-4-31-5M-3 4Q-16 9-21 8M-43 0Q-51-5-62-1" fill="none" stroke="currentColor" stroke-width="1.1"/><path d="M-13 2Q-17-6-26-9Q-23-2-13 2M-23 3Q-31 4-35 1Q-32-1-23 3M-29 6Q-26 11-18 8Q-21 6-29 6M-6 3Q-5-7-16-10Q-12-1-6 3M-43-1Q-52 2-53 6Q-45 6-43-1M-52-3L-62-8Q-61-3-52-3"/><circle cx="-65" cy="-1" r="1.6"/></g><path d="M0-14C2-10 7-7 0 3C-7-7-2-10 0-14M0 6Q5 10 0 14Q-5 10 0 6"/></svg></div>
+<nav class="index-list" aria-label="Storia · 1789–1799">
+<a class="entry" href="./Rivoluzione-francese/index.html"><span class="entry-line"><b>La Rivoluzione francese</b><i></i><em aria-hidden="true">I</em></span><span class="desc">Dall’Antico regime al colpo di Stato di Napoleone. Il diario degli eventi, le donne e gli uomini, i gruppi politici e i documenti di un decennio decisivo.</span><span class="go">Entra nel percorso →</span></a>
+</nav></div>
+</div>
+</main>
+<details class="plate-list"><summary class="switch">La presa della Bastiglia</summary>
+<div class="supplement"><div class="illustrated"><a class="illustration" href="./Rivoluzione-francese/index.html"><img src="./Rivoluzione-francese/assets/bastiglia.webp" alt="La presa della Bastiglia nell’acquerello di Jean-Pierre Houël del 1789." width="1600" height="1216" loading="lazy" decoding="async"><h3>La Rivoluzione francese</h3><p>Dall’Antico regime al colpo di Stato di Napoleone. Il diario degli eventi, le donne e gli uomini, i gruppi politici e i documenti di un decennio decisivo.</p></a></div></div></details>
+<footer class="f-end" data-gbprof-compliance-footer aria-label="Informazioni sui materiali didattici"><a href="../privacy.html">Privacy dei materiali</a><a href="../accessibilita.html">Accessibilità</a><a href="mailto:gb.prof.69@gmail.com">Contatti</a></footer>
+</div>
+
+
+<script src="../pwa-common/gbprof-accessibility.js?v=1"></script>
+</body>
+</html>
